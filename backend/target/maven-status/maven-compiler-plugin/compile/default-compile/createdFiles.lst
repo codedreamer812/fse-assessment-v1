@@ -1,0 +1,8 @@
+com\example\fseassessment\JvmDiagnosticsRunner.class
+com\example\fseassessment\repository\UserRepository.class
+com\example\fseassessment\service\UserService.class
+com\example\fseassessment\exception\GlobalExceptionHandler.class
+com\example\fseassessment\controller\UserController.class
+com\example\fseassessment\dto\UserDTO.class
+com\example\fseassessment\entity\User.class
+com\example\fseassessment\FseAssessmentApplication.class

@@ -1,0 +1,2 @@
+INSERT INTO app_user (name, email, note) VALUES ('John Doe', 'john.doe@example.com', 'First user');
+INSERT INTO app_user (name, email, note) VALUES ('Jane Smith', 'jane.smith@example.com', 'Second user');

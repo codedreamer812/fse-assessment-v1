@@ -1,0 +1,28 @@
+<button (click)="createUser()">Create User</button>
+
+<div *ngIf="loading">Loading...</div>
+<div *ngIf="error" class="error">{{ error }}</div>
+
+<table *ngIf="!loading">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Note</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{ user.id }}</td>
+      <td>{{ user.name }}</td>
+      <td>{{ user.email }}</td>
+      <td>{{ user.note }}</td>
+      <td>
+        <button (click)="editUser(user.id!)">Edit</button>
+        <button (click)="deleteUser(user.id!)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
